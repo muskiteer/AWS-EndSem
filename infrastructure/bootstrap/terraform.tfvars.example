@@ -1,0 +1,7 @@
+aws_region                  = "us-east-1"
+project_name                = "uc15-image-platform"
+owner                       = "IT317E-UC15"
+state_bucket_name           = "uc15-image-platform-tfstate-CHANGE-ME"
+create_github_oidc_provider = true
+github_repository           = "OWNER/uc15-image-platform"
+github_branch               = "main"

@@ -1,0 +1,10 @@
+aws_region           = "us-east-1"
+environment          = "demo"
+owner                = "IT317E-UC15"
+single_nat_gateway   = true
+worker_min_count     = 1
+worker_max_count     = 5
+worker_desired_count = 1
+scale_out_threshold  = 5
+alarm_email          = "alerts@example.com"
+monthly_budget_usd   = 25
