@@ -1,0 +1,5 @@
+bucket         = "uc15-image-platform-tfstate-CHANGE-ME"
+key            = "envs/dev/terraform.tfstate"
+region         = "us-east-1"
+dynamodb_table = "uc15-image-platform-tf-locks"
+encrypt        = true
