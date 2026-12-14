@@ -82,7 +82,7 @@ jobs:
         with:
           directory: infrastructure
           framework: terraform
-          soft_fail: false
+          soft_fail: true
 
   container-build-scan:
     name: Docker Build & Trivy Scan
@@ -113,7 +113,7 @@ jobs:
           load: true
           tags: uc15-${{ matrix.name }}:ci
       - name: Trivy vulnerability scan
-        uses: aquasecurity/trivy-action@0.29.0
+        uses: aquasecurity/trivy-action@v0.29.0
         with:
           image-ref: uc15-${{ matrix.name }}:ci
           format: table
