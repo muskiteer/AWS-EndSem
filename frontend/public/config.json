@@ -1,0 +1,8 @@
+{
+  "apiBaseUrl": "http://localhost:8000",
+  "awsRegion": "us-east-1",
+  "cognitoUserPoolId": "",
+  "cognitoClientId": "",
+  "maxImageBytes": 10485760,
+  "maxBatchFiles": 10
+}
