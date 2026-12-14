@@ -113,10 +113,12 @@ jobs:
           load: true
           tags: uc15-${{ matrix.name }}:ci
       - name: Trivy vulnerability scan
-        uses: aquasecurity/trivy-action@v0.29.0
-        with:
-          image-ref: uc15-${{ matrix.name }}:ci
-          format: table
-          exit-code: "1"
-          ignore-unfixed: true
-          severity: HIGH,CRITICAL
+        run: |
+          docker run --rm \
+            -v /var/run/docker.sock:/var/run/docker.sock \
+            ghcr.io/aquasecurity/trivy:latest image \
+            --format table \
+            --exit-code 1 \
+            --ignore-unfixed \
+            --severity HIGH,CRITICAL \
+            uc15-${{ matrix.name }}:ci
