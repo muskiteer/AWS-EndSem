@@ -20,11 +20,13 @@ frontend/.vite/
 
 # Terraform
 **/.terraform/
+**/.build/
 *.tfstate
 *.tfstate.*
 *.tfplan
 *.tfvars
 !**/terraform.tfvars.example
+backend.hcl
 crash.log
 override.tf
 override.tf.json

@@ -1,0 +1,1 @@
+{"root":["./src/App.test.tsx","./src/App.tsx","./src/config.ts","./src/main.tsx","./src/types.ts","./src/api/client.ts","./src/auth/cognito.ts","./src/components/AuthPanel.tsx","./src/components/Gallery.tsx","./src/components/UploadDialog.tsx","./src/test/setup.ts"],"version":"5.9.3"}
