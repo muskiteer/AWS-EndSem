@@ -283,9 +283,10 @@ resource "aws_sfn_state_machine" "pipeline" {
         Retry = [
           {
             ErrorEquals     = ["ECS.AmazonECSException", "ECS.LimitExceededException"]
-            IntervalSeconds = 5
-            MaxAttempts     = 4
-            BackoffRate     = 2.0
+            IntervalSeconds = 10
+            MaxAttempts     = 12
+            BackoffRate     = 1.35
+            MaxDelaySeconds = 45
           }
         ]
         ResultPath     = "$.grayscaleTask"
@@ -356,9 +357,10 @@ resource "aws_sfn_state_machine" "pipeline" {
         Retry = [
           {
             ErrorEquals     = ["ECS.AmazonECSException", "ECS.LimitExceededException"]
-            IntervalSeconds = 5
-            MaxAttempts     = 4
-            BackoffRate     = 2.0
+            IntervalSeconds = 10
+            MaxAttempts     = 12
+            BackoffRate     = 1.35
+            MaxDelaySeconds = 45
           }
         ]
         ResultPath     = "$.compressTask"

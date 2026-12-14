@@ -218,8 +218,8 @@ resource "aws_ecs_task_definition" "grayscale" {
   family                   = "${var.name_prefix}-worker-grayscale"
   network_mode             = "awsvpc"
   requires_compatibilities = ["FARGATE"]
-  cpu                      = tostring(var.cpu)
-  memory                   = tostring(var.memory)
+  cpu                      = tostring(var.ondemand_cpu)
+  memory                   = tostring(var.ondemand_memory)
   execution_role_arn       = aws_iam_role.execution.arn
   task_role_arn            = aws_iam_role.task.arn
 
@@ -256,8 +256,8 @@ resource "aws_ecs_task_definition" "compress" {
   family                   = "${var.name_prefix}-worker-compress"
   network_mode             = "awsvpc"
   requires_compatibilities = ["FARGATE"]
-  cpu                      = tostring(var.cpu)
-  memory                   = tostring(var.memory)
+  cpu                      = tostring(var.ondemand_cpu)
+  memory                   = tostring(var.ondemand_memory)
   execution_role_arn       = aws_iam_role.execution.arn
   task_role_arn            = aws_iam_role.task.arn
 
